@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <title>Tilt Roller</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23bfe6ff'/><path d='M2 16h28' stroke='%23d6345b' stroke-width='4'/></svg>" />
+    <script type="module" crossorigin src="./assets/index-DW1VEdOA.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DBvq9cje.css">
+  </head>
+  <body data-screen="start">
+    <main id="play">
+      <canvas id="canvas"></canvas>
+      <section id="screen">
+        <h1 id="headline">Tilt Roller</h1>
+        <p id="result"></p>
+        <p id="prompt">Press any button</p>
+        <dl id="help">
+          <div><dt>Controller</dt><dd>Left stick to tilt, A to restart, Start to pause</dd></div>
+          <div><dt>Keyboard</dt><dd>WASD or arrows to tilt, R to restart, Esc to pause</dd></div>
+          <div><dt>Touch</dt><dd>Drag anywhere to tilt</dd></div>
+        </dl>
+      </section>
+    </main>
+    <output id="time">0:00.00</output>
+    <span id="tuned" hidden>Tuned</span>
+    <nav>
+      <button id="tune" type="button">Tune</button>
+      <button id="restart" type="button">Restart</button>
+      <button id="pause" type="button">Pause</button>
+    </nav>
+  </body>
+</html>
