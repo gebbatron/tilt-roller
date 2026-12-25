@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
     <title>Tilt Roller</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23bfe6ff'/><path d='M2 16h28' stroke='%23d6345b' stroke-width='4'/></svg>" />
-    <script type="module" crossorigin src="./assets/index-DVl_D5YO.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-cEqvmLaI.css">
+    <script type="module" crossorigin src="./assets/index-BB31hTSN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BqlAWaqj.css">
   </head>
   <body data-screen="start">
     <main id="play">
@@ -15,26 +15,70 @@
         <h1 id="headline">Tilt Roller</h1>
         <p id="result"></p>
         <p id="detail"></p>
+        <p id="place" role="status"></p>
         <p id="prompt">Press any button</p>
         <form id="share" hidden>
           <input id="name" aria-label="Your name" placeholder="Your name" maxlength="20" autocomplete="nickname" />
           <button id="challenge" type="submit">Challenge a friend</button>
           <p id="share-status" role="status"></p>
         </form>
+        <div id="after" hidden>
+          <button id="next" type="button">Next stage</button>
+          <button id="choose" type="button">Choose a stage</button>
+        </div>
+        <div id="stages" role="group" aria-label="Stages"></div>
+        <div id="ways">
+          <button id="board-open" type="button" hidden>Leaderboard</button>
+          <button id="friends" type="button" hidden>Race friends</button>
+        </div>
+        <form id="join" hidden>
+          <input id="join-name" aria-label="Your name in the room" placeholder="Your name" maxlength="20" autocomplete="nickname" required />
+          <button type="submit">Join the room</button>
+        </form>
         <dl id="help">
-          <div><dt>Controller</dt><dd>Left stick to tilt, A to restart, Start to pause</dd></div>
-          <div><dt>Keyboard</dt><dd>WASD or arrows to tilt, R to restart, Esc to pause</dd></div>
-          <div><dt>Touch</dt><dd>Drag anywhere to tilt</dd></div>
+          <div class="no-touch"><dt>Controller</dt><dd>Left stick to tilt, A to restart, Y for the map, LB and RB to change stage</dd></div>
+          <div class="no-touch"><dt>Keyboard</dt><dd>WASD or arrows to tilt, R to restart, M for the map, Q and E to change stage</dd></div>
+          <div><dt>Touch</dt><dd>Drag anywhere to tilt, or tip the phone</dd></div>
         </dl>
       </section>
     </main>
     <output id="time">0:00.00</output>
     <span id="tuned" hidden>Tuned</span>
+    <strong id="big" role="status" hidden></strong>
+    <aside id="room" aria-label="Room" hidden>
+      <p id="room-status" role="status"></p>
+      <div id="room-stages">
+        <button id="stage-back" type="button" aria-label="Stage before">&lsaquo;</button>
+        <span id="room-stage" role="status"></span>
+        <button id="stage-on" type="button" aria-label="Next stage">&rsaquo;</button>
+      </div>
+      <ol id="players"></ol>
+      <p id="room-note"></p>
+      <button id="go" type="button">Start race</button>
+      <button id="invite" type="button">Invite friends</button>
+      <button id="leave" type="button">Leave</button>
+    </aside>
+    <section id="board" aria-label="Leaderboard" hidden>
+      <h2>Leaderboard</h2>
+      <button id="board-close" type="button">Close</button>
+      <p id="board-note" role="status"></p>
+      <form id="board-join" hidden>
+        <input id="board-name" aria-label="Your name on the leaderboard" placeholder="Your name" maxlength="20" autocomplete="nickname" />
+        <button id="board-save" type="submit">Join the leaderboard</button>
+        <p>Your name and best runs will be public.</p>
+      </form>
+      <ol id="board-top"></ol>
+      <button id="board-rename" type="button" hidden>Change name</button>
+    </section>
+    <button id="map" type="button"></button>
+    <p id="toast" role="alert" hidden></p>
     <nav>
       <button id="tune" type="button">Tune</button>
       <button id="ghost" type="button" hidden>Hide ghost</button>
       <button id="restart" type="button">Restart</button>
       <button id="pause" type="button">Pause</button>
+      <button id="tip" type="button" hidden>Tip to steer</button>
+      <button id="centre" type="button">Re-centre</button>
     </nav>
   </body>
 </html>
