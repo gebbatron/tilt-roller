@@ -1,101 +1,21 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
-    <meta name="theme-color" content="#3a2418" />
-    <title>Rolly Rolly</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'><circle r='46' fill='%23fff6e6' stroke='%233a2418' stroke-width='8'/><path d='M-41-8A42 42 0 0 1 41-8Z' fill='%232f7fc4'/><path d='M-41 8A42 42 0 0 0 41 8Z' fill='%23d8392f'/></svg>" />
-    <script type="module" crossorigin src="./assets/index-C6UIif-p.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/pictures-BYMSEc3T.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-QVVbBOH3.css">
-  </head>
-  <body data-screen="start">
-    <main id="play">
-      <canvas id="canvas"></canvas>
-      <section id="screen" hidden>
-        <div id="panel">
-          <h1 id="headline"></h1>
-          <p id="result"></p>
-          <p id="detail" role="status"></p>
-          <p id="place" role="status"></p>
-          <p id="prompt"></p>
-          <div id="after" hidden>
-            <button id="next" class="main" type="button">Next level</button>
-            <button id="replay" type="button">Play again</button>
-            <button id="choose" type="button">All levels</button>
-            <button id="board-open" type="button" hidden>Leaderboard</button>
-          </div>
-          <form id="share" hidden>
-            <input id="name" aria-label="Your name" placeholder="Your name" maxlength="20" autocomplete="nickname" />
-            <button id="challenge" type="submit">Challenge a friend</button>
-            <p id="share-status" role="status"></p>
-          </form>
-          <form id="join" hidden>
-            <input id="join-name" aria-label="Your name in the room" placeholder="Your name" maxlength="20" autocomplete="nickname" required />
-            <button class="main" type="submit">Join the room</button>
-          </form>
-          <dl id="help" hidden>
-            <div class="no-touch"><dt>Keyboard</dt><dd>WASD or arrows to tilt, R to restart, M for the map</dd></div>
-            <div class="no-touch"><dt>Controller</dt><dd>Left stick to tilt, A to restart, Y for the map</dd></div>
-            <div class="for-touch"><dt>Touch</dt><dd>Drag anywhere to tilt, or tip the phone</dd></div>
-          </dl>
-        </div>
-      </section>
-    </main>
-    <main id="title">
-      <h1 aria-label="Rolly Rolly"></h1>
-      <div id="low">
-        <p id="welcome" role="status"></p>
-        <div id="ways">
-        <button id="begin" class="main" type="button" disabled>Start</button>
-        <button id="skip" type="button" hidden>All levels</button>
-        <button id="friends" type="button" hidden>Race friends</button>
-        </div>
-      </div>
-    </main>
-    <main id="levels" aria-label="Levels"></main>
-    <output id="time">0:00.00</output>
-    <strong id="big" role="status" hidden></strong>
-    <aside id="room" aria-label="Room" hidden>
-      <p id="room-status" role="status"></p>
-      <div id="room-stages">
-        <button id="stage-back" type="button" aria-label="Level before">&lsaquo;</button>
-        <span id="room-stage" role="status"></span>
-        <button id="stage-on" type="button" aria-label="Next level">&rsaquo;</button>
-      </div>
-      <ol id="players"></ol>
-      <p id="room-note"></p>
-      <button id="go" type="button">Start race</button>
-      <button id="invite" type="button">Invite friends</button>
-      <button id="leave" type="button">Leave</button>
-    </aside>
-    <section id="board" aria-labelledby="board-title" hidden>
-      <div id="board-box">
-        <h2 id="board-title">Leaderboard</h2>
-        <button id="board-close" type="button">Close</button>
-        <p id="board-note" role="status"></p>
-        <form id="board-join" hidden>
-          <input id="board-name" aria-label="Your name on the leaderboard" placeholder="Your name" maxlength="20" autocomplete="nickname" />
-          <button id="board-save" class="main" type="submit">Join the leaderboard</button>
-          <p>Your name and best runs will be public.</p>
-        </form>
-        <ol id="board-top"></ol>
-        <button id="board-rename" type="button" hidden>Change name</button>
-      </div>
-    </section>
-    <button id="map" type="button"></button>
-    <button id="again" type="button" hidden>Try again</button>
-    <p id="hint" hidden></p>
-    <p id="toast" role="alert" hidden></p>
-    <nav>
-      <button id="back" type="button">Back</button>
-      <button id="leave-level" type="button">Levels</button>
-      <button id="restart" type="button">Restart</button>
-      <button id="pause" type="button">Pause</button>
-      <button id="tip" type="button" hidden>Tip to steer</button>
-      <button id="centre" type="button">Re-centre</button>
-      <button id="sound" type="button">All sound</button>
-    </nav>
-  </body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Rolly Rolly has moved</title>
+<style>body { margin: 0; display: grid; place-content: center; min-height: 100vh; font: 18px system-ui; background: #fff6e6; color: #3a2418 } a { color: inherit }</style>
+<p>Rolly Rolly has moved to <a href="https://burnmoreoil.com/rollyrolly/">burnmoreoil.com/rollyrolly</a></p>
+<form method="post" enctype="text/plain" action="https://burnmoreoil.com/rollyrolly/move"><input type="hidden" name="saved"></form>
+<script>
+  // Best times and settings go along, because a browser saves them for one address only.
+  var saved = {}
+  try {
+    for (var i = 0; i < localStorage.length; i++) {
+      var k = localStorage.key(i)
+      if (k.indexOf('tilt-roller.') === 0) saved[k] = localStorage.getItem(k)
+    }
+  } catch (e) {}
+  document.forms[0].saved.value = JSON.stringify({ hash: location.hash, saved: saved })
+  document.forms[0].submit()
+</script>
 </html>
